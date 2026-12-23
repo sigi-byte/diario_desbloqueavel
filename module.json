@@ -1,0 +1,8 @@
+{
+  "id": "diario-desbloqueavel",
+  "title": "Diário Desbloqueável",
+  "description": "Notas por guias, ocultas até o mestre revelar.",
+  "version": "2.0.0",
+  "compatibility": { "minimum": "13", "verified": "14" },
+  "esmodules": ["diario.js"]
+}
